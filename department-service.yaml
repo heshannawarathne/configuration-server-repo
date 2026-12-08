@@ -8,7 +8,7 @@ spring:
     username: root
     password: Pramod@12
   boot:
-    message: hello department service test 2
+    message: hello department service test 3
    
 
   jpa:
